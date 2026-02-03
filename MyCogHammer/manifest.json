@@ -1,0 +1,21 @@
+{
+    "Group": "Axel",
+    "Name": "MyCogHammer",
+    "Version": "1.0.0",
+    "Description": "MyCustomHammer",
+    "Authors": [
+        {
+            "Name": "Axel",
+            "Email": "example@example.com",
+            "Url": "https://your-url.com"
+        }
+    ],
+    "Website": "website",
+    "ServerVersion": "",
+    "Dependencies": {},
+    "OptionalDependencies": {},
+    "LoadBefore": {},
+    "DisabledByDefault": false,
+    "IncludesAssetPack": true,
+    "SubPlugins": []
+}
